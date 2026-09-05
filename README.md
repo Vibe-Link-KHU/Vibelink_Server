@@ -1,6 +1,6 @@
 🎵 VibeLink REST API
 Spotify api를 활용하여 spotify blend 기능을 목표로 만든 프로젝트의 스프링부트로 구성된 rest api 서버입니다.
-
+https://vibe-link-mcq3.vercel.app/
 🚀 주요 기능
 Spotify OAuth2 로그인 (/api/auth/authorize, /api/auth/callback)
 사용자 프로필 및 Top Artists 조회 (/api/me, /api/me/top-artists)
